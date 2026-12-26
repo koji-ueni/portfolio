@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOUENISHI LAB — 個人開発Webアプリ・ゲーム作品集</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231c1b18'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='800' font-size='18'>K</text></svg>">
+  <meta name="description" content="位置情報連動Webゲーム『ココノヒトビト』、AI腕立て伏せ応援PWA『PUSH-UP CHEER』、妖怪系デジタルデトックスタイマー『集中鬼』など、個人開発のWebアプリ・ゲームをまとめたポートフォリオ＆実験室。">
+
+  <!-- OGP (公開ドメイン確定後に og:url / og:image を絶対URLに更新してください) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KOUENISHI LAB — 個人開発Webアプリ・ゲーム作品集">
+  <meta property="og:description" content="個人開発のWebアプリ・ゲームをまとめたポートフォリオ＆実験室。ブラウザやスマホからすぐ遊べます。">
+  <meta property="og:image" content="./assets/images/kokonohitobito.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" id="brand-logo">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true">K</span>
+        <span id="brand-name">KOUENISHI LAB</span>
+      </a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="#works" id="nav-works">Works</a>
+        <a href="#wip" id="nav-wip">Lab / WIP</a>
+        <a href="#skills" id="nav-skills">Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow" id="hero-eyebrow">Indie Web Apps &amp; Games</p>
+          <h1 class="hero-title" id="hero-title">ちょっと変わったWebアプリとゲームをつくる実験室。</h1>
+          <p class="hero-bio" id="hero-bio">
+            位置情報ゲーム、AIトラッキングPWA、デジタルデトックスツールなど、思いついたアイデアを小さく作って公開しています。気になった作品があれば、ぜひそのまま遊んでみてください。
+          </p>
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary" id="hero-cta-works">作品を見る</a>
+            <a href="https://kouenishi.itch.io/" class="btn btn-secondary" id="hero-cta-itch" target="_blank" rel="noopener noreferrer">
+              <span>itch.io</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Published Works Section -->
+    <section class="section" id="works" aria-labelledby="works-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="works-heading">Works</h2>
+          <p class="section-subtitle">公開中のWebアプリ・ゲーム</p>
+        </div>
+        <div class="works-grid" id="works-grid">
+          <!-- js/main.js により js/works.js のデータから自動描画されます -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WIP / Prototypes Section -->
+    <section class="section wip-section" id="wip" aria-labelledby="wip-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="wip-heading">In Progress / Lab</h2>
+          <p class="section-subtitle">開発中・プロトタイプ企画</p>
+        </div>
+        <div class="wip-grid" id="wip-grid">
+          <!-- js/main.js により描画（works.js の showWipSection で表示切替可） -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="skills-heading">Skills &amp; Stack</h2>
+          <p class="section-subtitle">普段使っている技術・ツール</p>
+        </div>
+        <div class="skills-box">
+          <div class="skills-grid" id="skills-grid">
+            <!-- js/main.js により描画 -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <ul class="footer-links" id="footer-links" aria-label="外部リンク">
+        <!-- js/main.js により描画 -->
+      </ul>
+      <div class="footer-meta">
+        <a href="./privacy.html" id="footer-privacy-link">プライバシーポリシー</a>
+        <span id="footer-copyright">© 2026 kouenishi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/works.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
