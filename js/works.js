@@ -12,7 +12,7 @@ window.PORTFOLIO_DATA = {
     brandMark: "K",
     eyebrow: "Indie Web Apps & Games",
     catchphrase: "思いついたWebアプリとゲームをAIを利用してつくる実験室。",
-    bio: "位置情報ゲーム、AIで動きを判定する筋トレアプリ、デジタルデトックスタイマーなど、思いついたアイデアを小さく作って公開しています。気になった作品があれば、ぜひそのまま遊んでみてください。",
+    bio: "位置情報ゲーム、カメラ連動の筋トレ応援アプリ、デジタルデトックスタイマーなど、思いついたアイデアを小さく作って公開しています。気になった作品があれば、ぜひそのまま遊んでみてください。",
     copyrightName: "kouenishi"
   },
 
@@ -37,11 +37,11 @@ window.PORTFOLIO_DATA = {
     {
       id: "pushup-cheer",
       title: "PUSH-UP CHEER",
-      subtitle: "AI Push-up Tracker PWA",
+      subtitle: "Push-up Tracker PWA",
       description:
-        "AI顔認識＆加速度センサーで不正を防止する、アメコミ風バイリンガル腕立て伏せ応援PWA。",
+        "カメラの顔検出＆加速度センサーで不正を防止する、アメコミ風バイリンガル腕立て伏せ応援PWA。",
       thumbnail: "./assets/images/pushup-cheer.jpg",
-      tags: ["PWA", "AIトラッキング", "バイリンガル"],
+      tags: ["PWA", "顔検出", "バイリンガル"],
       actions: [
         {
           label: "アプリを開く",
