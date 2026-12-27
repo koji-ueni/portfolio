@@ -83,19 +83,21 @@ window.PORTFOLIO_DATA = {
   showWipSection: true,
   wipWorks: [
     {
-      id: "chime-duel",
-      title: "『チャイムが鳴るまで！〜放課後デュエル〜』",
+      id: "ukitoki",
+      title: "親子トランシーバーアプリ『ウキトキ』",
       status: "開発中",
-      description: "放課後の教室を舞台にした短時間対戦カード／アクション企画。",
-      tags: ["Unity", "Prototype"],
+      description:
+        "使っていないスマホを子どもに持たせ、テザリング有効範囲内だけで会話できる親子向けトランシーバーアプリ。",
+      tags: ["モバイルアプリ", "テザリング", "親子向け"],
       visible: true
     },
     {
-      id: "mecha-cockpit",
-      title: "一人称コックピット視点の巨大ロボットシミュレーター",
-      status: "プロトタイプ",
-      description: "計器やレバー操作にこだわった一人称視点の巨大ロボ操縦シミュレーター。",
-      tags: ["Unity", "3D", "Simulator"],
+      id: "kozu",
+      title: "構図先行型カメラアプリ『kozu』",
+      status: "開発中",
+      description:
+        "その日の構図ガイドラインに沿って撮影できるカメラアプリ。日付で構図が決まるため、世界中の人が同じ構図で撮影します。",
+      tags: ["カメラアプリ", "写真", "デイリー構図"],
       visible: true
     }
   ],
