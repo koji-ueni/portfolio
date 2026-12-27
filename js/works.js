@@ -65,11 +65,8 @@ window.PORTFOLIO_DATA = {
           primary: true
         },
         {
-          // Firebase Hosting のURLが決まったら "" の中に入力してください。
-          // 空文字のままにすると「ブラウザ版（準備中）」としてグレーアウト表示されます。
           label: "ブラウザ版",
-          url: "",
-          comingSoonLabel: "ブラウザ版 (準備中)",
+          url: "https://focusoni-browser.kouenishi.workers.dev/",
           primary: false
         }
       ]
