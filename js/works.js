@@ -70,6 +70,27 @@ window.PORTFOLIO_DATA = {
           primary: false
         }
       ]
+    },
+    {
+      id: "four-limb-ascent",
+      title: "『四肢登攀』",
+      subtitle: "FOUR-LIMB ASCENT",
+      description:
+        "指4本を使ってどれだけ早く登れるかを競うクライミングゲーム。隙間時間にサクッと挑めるタイムアタック向け暇つぶしアプリ。",
+      thumbnail: "./assets/images/four-limb-ascent.jpg",
+      tags: ["Webゲーム", "クライミング", "タイムアタック"],
+      actions: [
+        {
+          label: "ブラウザで遊ぶ",
+          url: "https://four-limb.kouenishi.workers.dev/",
+          primary: true
+        },
+        {
+          label: "itch.io",
+          url: "https://kouenishi.itch.io/four-limb-ascent",
+          primary: false
+        }
+      ]
     }
   ],
 
