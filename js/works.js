@@ -11,8 +11,8 @@ window.PORTFOLIO_DATA = {
     brandName: "KOUENISHI LAB",
     brandMark: "K",
     eyebrow: "Indie Web Apps & Games",
-    catchphrase: "ちょっと変わったWebアプリとゲームをつくる実験室。",
-    bio: "位置情報ゲーム、AIトラッキングPWA、デジタルデトックスツールなど、思いついたアイデアを小さく作って公開しています。気になった作品があれば、ぜひそのまま遊んでみてください。",
+    catchphrase: "思いついたWebアプリとゲームをAIを利用してつくる実験室。",
+    bio: "位置情報ゲーム、AIで動きを判定する筋トレアプリ、デジタルデトックスタイマーなど、思いついたアイデアを小さく作って公開しています。気になった作品があれば、ぜひそのまま遊んでみてください。",
     copyrightName: "kouenishi"
   },
 
